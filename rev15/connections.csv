@@ -22,7 +22,7 @@ U1,Nano ATmega328P,20,A1,S0,output,Module:Arduino_Nano
 U1,Nano ATmega328P,21,A2,S1,output,Module:Arduino_Nano
 U1,Nano ATmega328P,22,A3,S2,output,Module:Arduino_Nano
 U1,Nano ATmega328P,23,A4,S3,output,Module:Arduino_Nano
-U1,Nano ATmega328P,24,A5,NC,bidirectional,Module:Arduino_Nano
+U1,Nano ATmega328P,24,A5,BTN4,input,Module:Arduino_Nano
 U1,Nano ATmega328P,25,A6,NC,input,Module:Arduino_Nano
 U1,Nano ATmega328P,26,A7,NC,input,Module:Arduino_Nano
 U1,Nano ATmega328P,27,5V,+5V_LOGIC,power_in,Module:Arduino_Nano
@@ -53,27 +53,25 @@ J1,LFS-16A external,5,S1,S1,input,Connector_PinHeader_2.54mm:PinHeader_1x08_P2.5
 J1,LFS-16A external,6,S2,S2,input,Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical
 J1,LFS-16A external,7,S3,S3,input,Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical
 J1,LFS-16A external,8,EN,GND,input,Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical
-U3,MP1584 / +5V_LOGIC,1,IN+,VBAT_SW,power_in,CarrierParts:Buck_Wired
-U3,MP1584 / +5V_LOGIC,2,IN-,GND,power_in,CarrierParts:Buck_Wired
-U3,MP1584 / +5V_LOGIC,3,OUT+,+5V_LOGIC,power_out,CarrierParts:Buck_Wired
-U3,MP1584 / +5V_LOGIC,4,OUT-,GND,power_in,CarrierParts:Buck_Wired
-U4,MP1584 / +3V7_SUCTION,1,IN+,VBAT_SW,power_in,CarrierParts:Buck_Wired
-U4,MP1584 / +3V7_SUCTION,2,IN-,GND,power_in,CarrierParts:Buck_Wired
-U4,MP1584 / +3V7_SUCTION,3,OUT+,+3V7_SUCTION,power_out,CarrierParts:Buck_Wired
-U4,MP1584 / +3V7_SUCTION,4,OUT-,GND,power_in,CarrierParts:Buck_Wired
-J2,2S battery,1,+,BAT_POS,power_out,Connector_Wire:SolderWire-0.75sqmm_1x02_P4.8mm_D1.25mm_OD2.3mm
-J2,2S battery,2,-,GND,power_out,Connector_Wire:SolderWire-0.75sqmm_1x02_P4.8mm_D1.25mm_OD2.3mm
-SW1,Main switch (gate only),1,COM_G,GND,passive,Connector_Wire:SolderWire-0.75sqmm_1x02_P4.8mm_D1.25mm_OD2.3mm
-SW1,Main switch (gate only),2,NO,PWR_GATE,passive,Connector_Wire:SolderWire-0.75sqmm_1x02_P4.8mm_D1.25mm_OD2.3mm
-Q2,IPP80P03P4L-04 P-MOSFET,1,G,PWR_GATE,input,Package_TO_SOT_THT:TO-220-3_Vertical
-Q2,IPP80P03P4L-04 P-MOSFET,2,D,VBAT_SW,power_out,Package_TO_SOT_THT:TO-220-3_Vertical
-Q2,IPP80P03P4L-04 P-MOSFET,3,S,BAT_POS,power_in,Package_TO_SOT_THT:TO-220-3_Vertical
-J3,Left N20,1,1,LEFT1,passive,Connector_Wire:SolderWire-0.75sqmm_1x02_P4.8mm_D1.25mm_OD2.3mm
-J3,Left N20,2,2,LEFT2,passive,Connector_Wire:SolderWire-0.75sqmm_1x02_P4.8mm_D1.25mm_OD2.3mm
-J4,Right N20,1,1,RIGHT1,passive,Connector_Wire:SolderWire-0.75sqmm_1x02_P4.8mm_D1.25mm_OD2.3mm
-J4,Right N20,2,2,RIGHT2,passive,Connector_Wire:SolderWire-0.75sqmm_1x02_P4.8mm_D1.25mm_OD2.3mm
-J5,8520 suction,1,+,+3V7_SUCTION,passive,Connector_Wire:SolderWire-0.75sqmm_1x02_P4.8mm_D1.25mm_OD2.3mm
-J5,8520 suction,2,-,DRAIN,passive,Connector_Wire:SolderWire-0.75sqmm_1x02_P4.8mm_D1.25mm_OD2.3mm
+U3,MP1584 / +5V_LOGIC,1,IN+,VBAT_SW,power_in,CarrierParts:MP1584_22098
+U3,MP1584 / +5V_LOGIC,2,IN-,GND,power_in,CarrierParts:MP1584_22098
+U3,MP1584 / +5V_LOGIC,3,OUT+,+5V_LOGIC,power_out,CarrierParts:MP1584_22098
+U3,MP1584 / +5V_LOGIC,4,OUT-,GND,power_in,CarrierParts:MP1584_22098
+U4,MP1584 / +3V7_SUCTION,1,IN+,VBAT_SW,power_in,CarrierParts:MP1584_22098
+U4,MP1584 / +3V7_SUCTION,2,IN-,GND,power_in,CarrierParts:MP1584_22098
+U4,MP1584 / +3V7_SUCTION,3,OUT+,+3V7_SUCTION,power_out,CarrierParts:MP1584_22098
+U4,MP1584 / +3V7_SUCTION,4,OUT-,GND,power_in,CarrierParts:MP1584_22098
+J2,2S battery,1,-,GND,power_out,Connector_AMASS:AMASS_XT30UPB-M_1x02_P5.0mm_Vertical
+J2,2S battery,2,+,BAT_POS,power_out,Connector_AMASS:AMASS_XT30UPB-M_1x02_P5.0mm_Vertical
+SW1,SS12D10,1,LOAD,VBAT_SW,power_out,CarrierParts:SS12D10
+SW1,SS12D10,2,COM,BAT_POS,passive,CarrierParts:SS12D10
+SW1,SS12D10,3,SPARE,NC,passive,CarrierParts:SS12D10
+J3,Left N20,1,1,LEFT1,passive,CarrierParts:Motor_254
+J3,Left N20,2,2,LEFT2,passive,CarrierParts:Motor_254
+J4,Right N20,1,1,RIGHT1,passive,CarrierParts:Motor_254
+J4,Right N20,2,2,RIGHT2,passive,CarrierParts:Motor_254
+J5,8520 suction,1,+,+3V7_SUCTION,passive,CarrierParts:Motor_254
+J5,8520 suction,2,-,DRAIN,passive,CarrierParts:Motor_254
 Q1,IRLZ44N,1,G,GATE,input,Package_TO_SOT_THT:TO-220-3_Vertical
 Q1,IRLZ44N,2,D,DRAIN,passive,Package_TO_SOT_THT:TO-220-3_Vertical
 Q1,IRLZ44N,3,S,GND,passive,Package_TO_SOT_THT:TO-220-3_Vertical
@@ -83,8 +81,6 @@ R2,10k,1,1,GATE,passive,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horiz
 R2,10k,2,2,GND,passive,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
 R3,330R,1,1,LED_DRV,passive,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
 R3,330R,2,2,LED_A,passive,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
-R4,47k,1,1,BAT_POS,passive,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
-R4,47k,2,2,PWR_GATE,passive,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
 D1,1N5822 striped K,1,K,+3V7_SUCTION,passive,Diode_THT:D_DO-201AD_P15.24mm_Horizontal
 D1,1N5822 striped K,2,A,DRAIN,passive,Diode_THT:D_DO-201AD_P15.24mm_Horizontal
 D2,Status LED,1,K,GND,passive,LED_THT:LED_D3.0mm
@@ -97,12 +93,14 @@ C3,220uF 10V / sensor,1,+,+5V_LOGIC,passive,Capacitor_THT:CP_Radial_D8.0mm_P3.50
 C3,220uF 10V / sensor,2,-,GND,passive,Capacitor_THT:CP_Radial_D8.0mm_P3.50mm
 C4,100nF / sensor,1,+,+5V_LOGIC,passive,Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm
 C4,100nF / sensor,2,-,GND,passive,Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm
-SW2,Button 1,1,NO,BTN1,passive,Button_Switch_THT:SW_PUSH_6mm
-SW2,Button 1,2,COM,GND,passive,Button_Switch_THT:SW_PUSH_6mm
-SW3,Button 2,1,NO,BTN2,passive,Button_Switch_THT:SW_PUSH_6mm
-SW3,Button 2,2,COM,GND,passive,Button_Switch_THT:SW_PUSH_6mm
-SW4,Button 3,1,NO,BTN3,passive,Button_Switch_THT:SW_PUSH_6mm
-SW4,Button 3,2,COM,GND,passive,Button_Switch_THT:SW_PUSH_6mm
+SW2,Fan toggle,1,NO,BTN1,passive,Button_Switch_THT:SW_PUSH_6mm
+SW2,Fan toggle,2,COM,GND,passive,Button_Switch_THT:SW_PUSH_6mm
+SW3,Left dry run,1,NO,BTN2,passive,Button_Switch_THT:SW_PUSH_6mm
+SW3,Left dry run,2,COM,GND,passive,Button_Switch_THT:SW_PUSH_6mm
+SW4,Right dry run,1,NO,BTN3,passive,Button_Switch_THT:SW_PUSH_6mm
+SW4,Right dry run,2,COM,GND,passive,Button_Switch_THT:SW_PUSH_6mm
+SW5,Shortest replay,1,NO,BTN4,passive,Button_Switch_THT:SW_PUSH_6mm
+SW5,Shortest replay,2,COM,GND,passive,Button_Switch_THT:SW_PUSH_6mm
 TP1,Test pad,1,TP,VBAT_SW,passive,TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm
 TP2,Test pad,1,TP,+5V_LOGIC,passive,TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm
 TP3,Test pad,1,TP,+3V7_SUCTION,passive,TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm

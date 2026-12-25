@@ -10,7 +10,7 @@ def role(ref,pin,net):
     if ref=='U1':
         if pin in ('GND','5V','VIN'): return 'power_in'
         if pin=='3V3': return 'power_out'
-        if pin in ('D2','D4','D12','A0','RST','AREF','A6','A7'): return 'input'
+        if pin in ('D2','D4','D12','A0','A5','RST','AREF','A6','A7'): return 'input'
         return 'bidirectional' if net=='NC' else 'output'
     if ref=='U2':
         if pin in ('GND','VM','VCC'): return 'power_in'
@@ -19,17 +19,19 @@ def role(ref,pin,net):
     if ref=='J1':
         if pin in ('5V','GND'): return 'power_in'
         return 'output' if pin=='SIG' else 'input'
-    if ref=='J2' or (ref=='Q2' and pin=='D'): return 'power_out'
+    if ref=='J2' or (ref=='SW1' and pin=='LOAD'): return 'power_out'
     if ref=='Q2' and pin=='S': return 'power_in'
     if ref=='Q2' and pin=='G': return 'input'
     if ref=='Q1' and pin=='G': return 'input'
     return 'passive'
 def footprint(ref):
     if ref=='U2': return 'CarrierParts:Driver_SF11'
-    if ref in ('U3','U4'): return 'CarrierParts:Buck_Wired'
+    if ref in ('U3','U4'): return 'CarrierParts:MP1584_22098'
     if ref=='J1': return 'Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical'
-    if ref in ('J2','J3','J4','J5','SW1'): return 'Connector_Wire:SolderWire-0.75sqmm_1x02_P4.8mm_D1.25mm_OD2.3mm'
-    if ref in ('SW2','SW3','SW4'): return 'Button_Switch_THT:SW_PUSH_6mm'
+    if ref=='J2': return 'Connector_AMASS:AMASS_XT30UPB-M_1x02_P5.0mm_Vertical'
+    if ref in ('J3','J4','J5'): return 'CarrierParts:Motor_254'
+    if ref=='SW1': return 'CarrierParts:SS12D10'
+    if ref in ('SW2','SW3','SW4','SW5'): return 'Button_Switch_THT:SW_PUSH_6mm'
     if ref in ('C1','C2'): return 'Capacitor_THT:CP_Radial_D10.0mm_P5.00mm'
     if ref=='C3': return 'Capacitor_THT:CP_Radial_D8.0mm_P3.50mm'
     if ref=='C4': return 'Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm'
@@ -73,21 +75,20 @@ def block(ref,value,col,row,pins):
         rows.append([ref,value,i+1,pin,net,kind,fp])
     libs.append(f'(symbol "{name}" (pin_names (offset 0.635)) (in_bom yes) (on_board yes) {props(0,0)} (symbol "{ref}_1_1" {body}))')
     items.append(f'(symbol (lib_id "{name}") (at {x:.2f} {y:.2f} 0) (unit 1) (in_bom yes) (on_board yes) (uuid {uid(ref)}) {props(x,y)} {pp} {field} (instances (project "Carrier" (path "/{root}" (reference "{ref}") (unit 1)))))')
-note(210,12,'YANTRIKA   /   LINE FOLLOWER     •     02   ELECTRICAL REVIEW',2.54)
-note(210,19,'DRAFT   /   U2, U3, U4 and connector numbering provisional. Verify all footprints before PCB sync.')
-block('U1','Nano ATmega328P',0,27,'D1:NC D0:NC RST:NC GND:GND D2:BTN1 D3:SUCTION_PWM D4:BTN2 D5:PWMA D6:PWMB D7:AIN1 D8:AIN2 D9:BIN1 D10:BIN2 D11:NC D12:BTN3 D13:LED_DRV 3V3:NC AREF:NC A0:SIG A1:S0 A2:S1 A3:S2 A4:S3 A5:NC A6:NC A7:NC 5V:+5V_LOGIC RST:NC GND:GND VIN:NC')
+note(210,12,'YANTRIKA   /   LINE FOLLOWER     •     REV 15',2.54)
+note(210,19,'SW1 center battery positive. Verify DC load rating before powering motors.')
+block('U1','Nano ATmega328P',0,27,'D1:NC D0:NC RST:NC GND:GND D2:BTN1 D3:SUCTION_PWM D4:BTN2 D5:PWMA D6:PWMB D7:AIN1 D8:AIN2 D9:BIN1 D10:BIN2 D11:NC D12:BTN3 D13:LED_DRV 3V3:NC AREF:NC A0:SIG A1:S0 A2:S1 A3:S2 A4:S3 A5:BTN4 A6:NC A7:NC 5V:+5V_LOGIC RST:NC GND:GND VIN:NC')
 block('U2','TB6612FNG module',1,27,'VM:VBAT_SW VCC:+5V_LOGIC GND:GND GND:GND GND:GND STBY:+5V_LOGIC AO1:LEFT1 AO2:LEFT2 BO1:RIGHT1 BO2:RIGHT2 PWMA:PWMA PWMB:PWMB AIN1:AIN1 AIN2:AIN2 BIN1:BIN1 BIN2:BIN2')
 block('J1','LFS-16A external',2,27,'GND:GND 5V:+5V_LOGIC SIG:SIG S0:S0 S1:S1 S2:S2 S3:S3 EN:GND')
 for i,rail in enumerate(['+5V_LOGIC','+3V7_SUCTION']):
     block('U'+str(3+i),'MP1584 / '+rail,3+i,27,'IN+:VBAT_SW IN-:GND OUT+:'+rail+' OUT-:GND')
-block('J2','2S battery',3,51,'+:BAT_POS -:GND')
-block('SW1','Main switch (gate only)',4,49,'COM_G:GND NO:PWR_GATE')
-block('Q2','IPP80P03P4L-04 P-MOSFET',4,65,'G:PWR_GATE D:VBAT_SW S:BAT_POS')
+block('J2','2S battery',3,51,'-:GND +:BAT_POS')
+block('SW1','SS12D10',4,49,'LOAD:VBAT_SW COM:BAT_POS SPARE:NC')
 block('J3','Left N20',1,72,'1:LEFT1 2:LEFT2')
 block('J4','Right N20',2,72,'1:RIGHT1 2:RIGHT2')
 block('J5','8520 suction',3,72,'+:+3V7_SUCTION -:DRAIN')
 block('Q1','IRLZ44N',4,85,'G:GATE D:DRAIN S:GND')
-for i,(v,p) in enumerate([('220R','SUCTION_PWM GATE'),('10k','GATE GND'),('330R','LED_DRV LED_A'),('47k','BAT_POS PWR_GATE')]):
+for i,(v,p) in enumerate([('220R','SUCTION_PWM GATE'),('10k','GATE GND'),('330R','LED_DRV LED_A')]):
     a,b=p.split()
     block('R'+str(i+1),v,i if i<3 else 4,103 if i<3 else 101,'1:'+a+' 2:'+b)
 block('D1','1N5822 striped K',3,103,'K:+3V7_SUCTION A:DRAIN')
@@ -96,7 +97,7 @@ for i,(v,rail) in enumerate([('470uF 16V / suction','+3V7_SUCTION'),('470uF 16V 
     block('C'+str(i+1),v,i,127,'+:'+rail+' -:GND')
 note(377,166,'Motor-side 100nF')
 note(377,171,'across J5 at motor')
-for i in range(3): block('SW'+str(i+2),'Button '+str(i+1),i,151,f'NO:BTN{i+1} COM:GND')
+for i in range(4): block('SW'+str(i+2),['Fan toggle','Left dry run','Right dry run','Shortest replay'][i],i,151,f'NO:BTN{i+1} COM:GND')
 for i,rail in enumerate(['VBAT_SW','+5V_LOGIC','+3V7_SUCTION','GND']):
     block('TP'+str(i+1),'Test pad',i,175,'TP:'+rail)
 note(126,251,'EN tied low   /   STBY tied high   /   Buttons use INPUT_PULLUP   /   VIN unused')

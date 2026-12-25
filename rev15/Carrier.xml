@@ -1,8 +1,8 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <export version="E">
   <design>
-    <source>Carrier.kicad_sch</source>
-    <date>2026-12-25T08:58:52</date>
+    <source>C:\Users\mahesh patil\Yantrika\Line Follower\rev15\Carrier.kicad_sch</source>
+    <date>2026-12-25T15:31:59</date>
     <tool>Eeschema 10.0.9</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
@@ -186,9 +186,9 @@
     </comp>
     <comp ref="J2">
       <value>2S battery</value>
-      <footprint>Connector_Wire:SolderWire-0.75sqmm_1x02_P4.8mm_D1.25mm_OD2.3mm</footprint>
+      <footprint>Connector_AMASS:AMASS_XT30UPB-M_1x02_P5.0mm_Vertical</footprint>
       <fields>
-        <field name="Footprint">Connector_Wire:SolderWire-0.75sqmm_1x02_P4.8mm_D1.25mm_OD2.3mm</field>
+        <field name="Footprint">Connector_AMASS:AMASS_XT30UPB-M_1x02_P5.0mm_Vertical</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -208,9 +208,9 @@
     </comp>
     <comp ref="J3">
       <value>Left N20</value>
-      <footprint>Connector_Wire:SolderWire-0.75sqmm_1x02_P4.8mm_D1.25mm_OD2.3mm</footprint>
+      <footprint>CarrierParts:Motor_254</footprint>
       <fields>
-        <field name="Footprint">Connector_Wire:SolderWire-0.75sqmm_1x02_P4.8mm_D1.25mm_OD2.3mm</field>
+        <field name="Footprint">CarrierParts:Motor_254</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -230,9 +230,9 @@
     </comp>
     <comp ref="J4">
       <value>Right N20</value>
-      <footprint>Connector_Wire:SolderWire-0.75sqmm_1x02_P4.8mm_D1.25mm_OD2.3mm</footprint>
+      <footprint>CarrierParts:Motor_254</footprint>
       <fields>
-        <field name="Footprint">Connector_Wire:SolderWire-0.75sqmm_1x02_P4.8mm_D1.25mm_OD2.3mm</field>
+        <field name="Footprint">CarrierParts:Motor_254</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -252,9 +252,9 @@
     </comp>
     <comp ref="J5">
       <value>8520 suction</value>
-      <footprint>Connector_Wire:SolderWire-0.75sqmm_1x02_P4.8mm_D1.25mm_OD2.3mm</footprint>
+      <footprint>CarrierParts:Motor_254</footprint>
       <fields>
-        <field name="Footprint">Connector_Wire:SolderWire-0.75sqmm_1x02_P4.8mm_D1.25mm_OD2.3mm</field>
+        <field name="Footprint">CarrierParts:Motor_254</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -285,29 +285,6 @@
       <property name="Sheetfile" value="Carrier.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
       <tstamps>62aaff5e-dfdc-53da-b54c-68c3ca2f220c</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="1"/>
-            <pin num="2"/>
-            <pin num="3"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
-    <comp ref="Q2">
-      <value>IPP80P03P4L-04 P-MOSFET</value>
-      <footprint>Package_TO_SOT_THT:TO-220-3_Vertical</footprint>
-      <fields>
-        <field name="Footprint">Package_TO_SOT_THT:TO-220-3_Vertical</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="LF" part="Q2" description=""/>
-      <property name="Sheetname" value="Carrier"/>
-      <property name="Sheetfile" value="Carrier.kicad_sch"/>
-      <sheetpath names="/" tstamps="/"/>
-      <tstamps>a73759e3-9833-54f6-a52d-a96d763a3723</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -384,33 +361,11 @@
         </unit>
       </units>
     </comp>
-    <comp ref="R4">
-      <value>47k</value>
-      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</footprint>
-      <fields>
-        <field name="Footprint">Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="LF" part="R4" description=""/>
-      <property name="Sheetname" value="Carrier"/>
-      <property name="Sheetfile" value="Carrier.kicad_sch"/>
-      <sheetpath names="/" tstamps="/"/>
-      <tstamps>b5ecff86-d524-5751-ba7f-8c73660187bd</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="1"/>
-            <pin num="2"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
     <comp ref="SW1">
-      <value>Main switch (gate only)</value>
-      <footprint>Connector_Wire:SolderWire-0.75sqmm_1x02_P4.8mm_D1.25mm_OD2.3mm</footprint>
+      <value>SS12D10</value>
+      <footprint>CarrierParts:SS12D10</footprint>
       <fields>
-        <field name="Footprint">Connector_Wire:SolderWire-0.75sqmm_1x02_P4.8mm_D1.25mm_OD2.3mm</field>
+        <field name="Footprint">CarrierParts:SS12D10</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -424,12 +379,13 @@
           <pins>
             <pin num="1"/>
             <pin num="2"/>
+            <pin num="3"/>
           </pins>
         </unit>
       </units>
     </comp>
     <comp ref="SW2">
-      <value>Button 1</value>
+      <value>Fan toggle</value>
       <footprint>Button_Switch_THT:SW_PUSH_6mm</footprint>
       <fields>
         <field name="Footprint">Button_Switch_THT:SW_PUSH_6mm</field>
@@ -451,7 +407,7 @@
       </units>
     </comp>
     <comp ref="SW3">
-      <value>Button 2</value>
+      <value>Left dry run</value>
       <footprint>Button_Switch_THT:SW_PUSH_6mm</footprint>
       <fields>
         <field name="Footprint">Button_Switch_THT:SW_PUSH_6mm</field>
@@ -473,7 +429,7 @@
       </units>
     </comp>
     <comp ref="SW4">
-      <value>Button 3</value>
+      <value>Right dry run</value>
       <footprint>Button_Switch_THT:SW_PUSH_6mm</footprint>
       <fields>
         <field name="Footprint">Button_Switch_THT:SW_PUSH_6mm</field>
@@ -485,6 +441,28 @@
       <property name="Sheetfile" value="Carrier.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
       <tstamps>da7cce41-86c8-5665-8cf4-3fc4666eb035</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW5">
+      <value>Shortest replay</value>
+      <footprint>Button_Switch_THT:SW_PUSH_6mm</footprint>
+      <fields>
+        <field name="Footprint">Button_Switch_THT:SW_PUSH_6mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="LF" part="SW5" description=""/>
+      <property name="Sheetname" value="Carrier"/>
+      <property name="Sheetfile" value="Carrier.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>59f99f9e-b333-5a20-b1da-8f798b87aa3f</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -666,9 +644,9 @@
     </comp>
     <comp ref="U3">
       <value>MP1584 / +5V_LOGIC</value>
-      <footprint>CarrierParts:Buck_Wired</footprint>
+      <footprint>CarrierParts:MP1584_22098</footprint>
       <fields>
-        <field name="Footprint">CarrierParts:Buck_Wired</field>
+        <field name="Footprint">CarrierParts:MP1584_22098</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -690,9 +668,9 @@
     </comp>
     <comp ref="U4">
       <value>MP1584 / +3V7_SUCTION</value>
-      <footprint>CarrierParts:Buck_Wired</footprint>
+      <footprint>CarrierParts:MP1584_22098</footprint>
       <fields>
-        <field name="Footprint">CarrierParts:Buck_Wired</field>
+        <field name="Footprint">CarrierParts:MP1584_22098</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
@@ -820,8 +798,8 @@
         <field name="Description"/>
       </fields>
       <pins>
-        <pin num="1" name="+" type="power_out"/>
-        <pin num="2" name="-" type="power_out"/>
+        <pin num="1" name="-" type="power_out"/>
+        <pin num="2" name="+" type="power_out"/>
       </pins>
     </libpart>
     <libpart lib="LF" part="J3">
@@ -877,20 +855,6 @@
         <pin num="3" name="S" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="LF" part="Q2">
-      <fields>
-        <field name="Reference">Q2</field>
-        <field name="Value">IPP80P03P4L-04 P-MOSFET</field>
-        <field name="Footprint"/>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="G" type="input"/>
-        <pin num="2" name="D" type="power_out"/>
-        <pin num="3" name="S" type="power_in"/>
-      </pins>
-    </libpart>
     <libpart lib="LF" part="R1">
       <fields>
         <field name="Reference">R1</field>
@@ -930,36 +894,24 @@
         <pin num="2" name="2" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="LF" part="R4">
-      <fields>
-        <field name="Reference">R4</field>
-        <field name="Value">47k</field>
-        <field name="Footprint"/>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="1" type="passive"/>
-        <pin num="2" name="2" type="passive"/>
-      </pins>
-    </libpart>
     <libpart lib="LF" part="SW1">
       <fields>
         <field name="Reference">SW1</field>
-        <field name="Value">Main switch (gate only)</field>
+        <field name="Value">SS12D10</field>
         <field name="Footprint"/>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <pins>
-        <pin num="1" name="COM_G" type="passive"/>
-        <pin num="2" name="NO" type="passive"/>
+        <pin num="1" name="LOAD" type="power_out"/>
+        <pin num="2" name="COM" type="passive"/>
+        <pin num="3" name="SPARE" type="passive"/>
       </pins>
     </libpart>
     <libpart lib="LF" part="SW2">
       <fields>
         <field name="Reference">SW2</field>
-        <field name="Value">Button 1</field>
+        <field name="Value">Fan toggle</field>
         <field name="Footprint"/>
         <field name="Datasheet"/>
         <field name="Description"/>
@@ -972,7 +924,7 @@
     <libpart lib="LF" part="SW3">
       <fields>
         <field name="Reference">SW3</field>
-        <field name="Value">Button 2</field>
+        <field name="Value">Left dry run</field>
         <field name="Footprint"/>
         <field name="Datasheet"/>
         <field name="Description"/>
@@ -985,7 +937,20 @@
     <libpart lib="LF" part="SW4">
       <fields>
         <field name="Reference">SW4</field>
-        <field name="Value">Button 3</field>
+        <field name="Value">Right dry run</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="NO" type="passive"/>
+        <pin num="2" name="COM" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="LF" part="SW5">
+      <fields>
+        <field name="Reference">SW5</field>
+        <field name="Value">Shortest replay</field>
         <field name="Footprint"/>
         <field name="Datasheet"/>
         <field name="Description"/>
@@ -1075,7 +1040,7 @@
         <pin num="21" name="A2" type="output"/>
         <pin num="22" name="A3" type="output"/>
         <pin num="23" name="A4" type="output"/>
-        <pin num="24" name="A5" type="bidirectional"/>
+        <pin num="24" name="A5" type="input"/>
         <pin num="25" name="A6" type="input"/>
         <pin num="26" name="A7" type="input"/>
         <pin num="27" name="5V" type="power_in"/>
@@ -1148,14 +1113,14 @@
     </library>
   </libraries>
   <nets>
-    <net code="1" name="/+3V7_SUCTION" class="Default">
+    <net code="1" name="/+3V7_SUCTION" class="Power_High">
       <node ref="C1" pin="1" pinfunction="+_1" pintype="passive"/>
       <node ref="D1" pin="1" pinfunction="K_1" pintype="passive"/>
       <node ref="J5" pin="1" pinfunction="+_1" pintype="passive"/>
       <node ref="TP3" pin="1" pinfunction="TP_1" pintype="passive"/>
       <node ref="U4" pin="3" pinfunction="OUT+_3" pintype="power_out"/>
     </net>
-    <net code="2" name="/+5V_LOGIC" class="Default">
+    <net code="2" name="/+5V_LOGIC" class="Power_Med">
       <node ref="C3" pin="1" pinfunction="+_1" pintype="passive"/>
       <node ref="C4" pin="1" pinfunction="+_1" pintype="passive"/>
       <node ref="J1" pin="2" pinfunction="5V_2" pintype="power_in"/>
@@ -1165,50 +1130,53 @@
       <node ref="U2" pin="6" pinfunction="STBY_6" pintype="input"/>
       <node ref="U3" pin="3" pinfunction="OUT+_3" pintype="power_out"/>
     </net>
-    <net code="3" name="/AIN1" class="Default">
+    <net code="3" name="/AIN1" class="Signal">
       <node ref="U1" pin="10" pinfunction="D7_10" pintype="output"/>
       <node ref="U2" pin="13" pinfunction="AIN1_13" pintype="input"/>
     </net>
-    <net code="4" name="/AIN2" class="Default">
+    <net code="4" name="/AIN2" class="Signal">
       <node ref="U1" pin="11" pinfunction="D8_11" pintype="output"/>
       <node ref="U2" pin="14" pinfunction="AIN2_14" pintype="input"/>
     </net>
-    <net code="5" name="/BAT_POS" class="Default">
-      <node ref="J2" pin="1" pinfunction="+_1" pintype="power_out"/>
-      <node ref="Q2" pin="3" pinfunction="S_3" pintype="power_in"/>
-      <node ref="R4" pin="1" pinfunction="1_1" pintype="passive"/>
+    <net code="5" name="/BAT_POS" class="Power_High">
+      <node ref="J2" pin="2" pinfunction="+_2" pintype="power_out"/>
+      <node ref="SW1" pin="2" pinfunction="COM_2" pintype="passive"/>
     </net>
-    <net code="6" name="/BIN1" class="Default">
+    <net code="6" name="/BIN1" class="Signal">
       <node ref="U1" pin="12" pinfunction="D9_12" pintype="output"/>
       <node ref="U2" pin="15" pinfunction="BIN1_15" pintype="input"/>
     </net>
-    <net code="7" name="/BIN2" class="Default">
+    <net code="7" name="/BIN2" class="Signal">
       <node ref="U1" pin="13" pinfunction="D10_13" pintype="output"/>
       <node ref="U2" pin="16" pinfunction="BIN2_16" pintype="input"/>
     </net>
-    <net code="8" name="/BTN1" class="Default">
+    <net code="8" name="/BTN1" class="Signal">
       <node ref="SW2" pin="1" pinfunction="NO_1" pintype="passive"/>
       <node ref="U1" pin="5" pinfunction="D2_5" pintype="input"/>
     </net>
-    <net code="9" name="/BTN2" class="Default">
+    <net code="9" name="/BTN2" class="Signal">
       <node ref="SW3" pin="1" pinfunction="NO_1" pintype="passive"/>
       <node ref="U1" pin="7" pinfunction="D4_7" pintype="input"/>
     </net>
-    <net code="10" name="/BTN3" class="Default">
+    <net code="10" name="/BTN3" class="Signal">
       <node ref="SW4" pin="1" pinfunction="NO_1" pintype="passive"/>
       <node ref="U1" pin="15" pinfunction="D12_15" pintype="input"/>
     </net>
-    <net code="11" name="/DRAIN" class="Default">
+    <net code="11" name="/BTN4" class="Default">
+      <node ref="SW5" pin="1" pinfunction="NO_1" pintype="passive"/>
+      <node ref="U1" pin="24" pinfunction="A5_24" pintype="input"/>
+    </net>
+    <net code="12" name="/DRAIN" class="Power_High">
       <node ref="D1" pin="2" pinfunction="A_2" pintype="passive"/>
       <node ref="J5" pin="2" pinfunction="-_2" pintype="passive"/>
       <node ref="Q1" pin="2" pinfunction="D_2" pintype="passive"/>
     </net>
-    <net code="12" name="/GATE" class="Default">
+    <net code="13" name="/GATE" class="Signal">
       <node ref="Q1" pin="1" pinfunction="G_1" pintype="input"/>
       <node ref="R1" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="R2" pin="1" pinfunction="1_1" pintype="passive"/>
     </net>
-    <net code="13" name="/GND" class="Default">
+    <net code="14" name="/GND" class="GND_Class">
       <node ref="C1" pin="2" pinfunction="-_2" pintype="passive"/>
       <node ref="C2" pin="2" pinfunction="-_2" pintype="passive"/>
       <node ref="C3" pin="2" pinfunction="-_2" pintype="passive"/>
@@ -1216,13 +1184,13 @@
       <node ref="D2" pin="1" pinfunction="K_1" pintype="passive"/>
       <node ref="J1" pin="1" pinfunction="GND_1" pintype="power_in"/>
       <node ref="J1" pin="8" pinfunction="EN_8" pintype="input"/>
-      <node ref="J2" pin="2" pinfunction="-_2" pintype="power_out"/>
+      <node ref="J2" pin="1" pinfunction="-_1" pintype="power_out"/>
       <node ref="Q1" pin="3" pinfunction="S_3" pintype="passive"/>
       <node ref="R2" pin="2" pinfunction="2_2" pintype="passive"/>
-      <node ref="SW1" pin="1" pinfunction="COM_G_1" pintype="passive"/>
       <node ref="SW2" pin="2" pinfunction="COM_2" pintype="passive"/>
       <node ref="SW3" pin="2" pinfunction="COM_2" pintype="passive"/>
       <node ref="SW4" pin="2" pinfunction="COM_2" pintype="passive"/>
+      <node ref="SW5" pin="2" pinfunction="COM_2" pintype="passive"/>
       <node ref="TP4" pin="1" pinfunction="TP_1" pintype="passive"/>
       <node ref="U1" pin="29" pinfunction="GND_29" pintype="power_in"/>
       <node ref="U1" pin="4" pinfunction="GND_4" pintype="power_in"/>
@@ -1234,80 +1202,75 @@
       <node ref="U4" pin="2" pinfunction="IN-_2" pintype="power_in"/>
       <node ref="U4" pin="4" pinfunction="OUT-_4" pintype="power_in"/>
     </net>
-    <net code="14" name="/LED_A" class="Default">
+    <net code="15" name="/LED_A" class="Signal">
       <node ref="D2" pin="2" pinfunction="A_2" pintype="passive"/>
       <node ref="R3" pin="2" pinfunction="2_2" pintype="passive"/>
     </net>
-    <net code="15" name="/LED_DRV" class="Default">
+    <net code="16" name="/LED_DRV" class="Signal">
       <node ref="R3" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="U1" pin="16" pinfunction="D13_16" pintype="output"/>
     </net>
-    <net code="16" name="/LEFT1" class="Default">
+    <net code="17" name="/LEFT1" class="Power_Med">
       <node ref="J3" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="U2" pin="7" pinfunction="AO1_7" pintype="output"/>
     </net>
-    <net code="17" name="/LEFT2" class="Default">
+    <net code="18" name="/LEFT2" class="Power_Med">
       <node ref="J3" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="U2" pin="8" pinfunction="AO2_8" pintype="output"/>
     </net>
-    <net code="18" name="/PWMA" class="Default">
+    <net code="19" name="/PWMA" class="Signal">
       <node ref="U1" pin="8" pinfunction="D5_8" pintype="output"/>
       <node ref="U2" pin="11" pinfunction="PWMA_11" pintype="input"/>
     </net>
-    <net code="19" name="/PWMB" class="Default">
+    <net code="20" name="/PWMB" class="Signal">
       <node ref="U1" pin="9" pinfunction="D6_9" pintype="output"/>
       <node ref="U2" pin="12" pinfunction="PWMB_12" pintype="input"/>
     </net>
-    <net code="20" name="/PWR_GATE" class="Default">
-      <node ref="Q2" pin="1" pinfunction="G_1" pintype="input"/>
-      <node ref="R4" pin="2" pinfunction="2_2" pintype="passive"/>
-      <node ref="SW1" pin="2" pinfunction="NO_2" pintype="passive"/>
-    </net>
-    <net code="21" name="/RIGHT1" class="Default">
+    <net code="21" name="/RIGHT1" class="Power_Med">
       <node ref="J4" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="U2" pin="9" pinfunction="BO1_9" pintype="output"/>
     </net>
-    <net code="22" name="/RIGHT2" class="Default">
+    <net code="22" name="/RIGHT2" class="Power_Med">
       <node ref="J4" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="U2" pin="10" pinfunction="BO2_10" pintype="output"/>
     </net>
-    <net code="23" name="/S0" class="Default">
+    <net code="23" name="/S0" class="Signal">
       <node ref="J1" pin="4" pinfunction="S0_4" pintype="input"/>
       <node ref="U1" pin="20" pinfunction="A1_20" pintype="output"/>
     </net>
-    <net code="24" name="/S1" class="Default">
+    <net code="24" name="/S1" class="Signal">
       <node ref="J1" pin="5" pinfunction="S1_5" pintype="input"/>
       <node ref="U1" pin="21" pinfunction="A2_21" pintype="output"/>
     </net>
-    <net code="25" name="/S2" class="Default">
+    <net code="25" name="/S2" class="Signal">
       <node ref="J1" pin="6" pinfunction="S2_6" pintype="input"/>
       <node ref="U1" pin="22" pinfunction="A3_22" pintype="output"/>
     </net>
-    <net code="26" name="/S3" class="Default">
+    <net code="26" name="/S3" class="Signal">
       <node ref="J1" pin="7" pinfunction="S3_7" pintype="input"/>
       <node ref="U1" pin="23" pinfunction="A4_23" pintype="output"/>
     </net>
-    <net code="27" name="/SIG" class="Default">
+    <net code="27" name="/SIG" class="Signal">
       <node ref="J1" pin="3" pinfunction="SIG_3" pintype="output"/>
       <node ref="U1" pin="19" pinfunction="A0_19" pintype="input"/>
     </net>
-    <net code="28" name="/SUCTION_PWM" class="Default">
+    <net code="28" name="/SUCTION_PWM" class="Signal">
       <node ref="R1" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="U1" pin="6" pinfunction="D3_6" pintype="output"/>
     </net>
-    <net code="29" name="/VBAT_SW" class="Default">
+    <net code="29" name="/VBAT_SW" class="Power_High">
       <node ref="C2" pin="1" pinfunction="+_1" pintype="passive"/>
-      <node ref="Q2" pin="2" pinfunction="D_2" pintype="power_out"/>
+      <node ref="SW1" pin="1" pinfunction="LOAD_1" pintype="power_out"/>
       <node ref="TP1" pin="1" pinfunction="TP_1" pintype="passive"/>
       <node ref="U2" pin="1" pinfunction="VM_1" pintype="power_in"/>
       <node ref="U3" pin="1" pinfunction="IN+_1" pintype="power_in"/>
       <node ref="U4" pin="1" pinfunction="IN+_1" pintype="power_in"/>
     </net>
-    <net code="30" name="unconnected-(U1-3V3-Pad17)" class="Default">
-      <node ref="U1" pin="17" pinfunction="3V3_17" pintype="power_out+no_connect"/>
+    <net code="30" name="unconnected-(SW1-SPARE-Pad3)" class="Default">
+      <node ref="SW1" pin="3" pinfunction="SPARE_3" pintype="passive+no_connect"/>
     </net>
-    <net code="31" name="unconnected-(U1-A5-Pad24)" class="Default">
-      <node ref="U1" pin="24" pinfunction="A5_24" pintype="bidirectional+no_connect"/>
+    <net code="31" name="unconnected-(U1-3V3-Pad17)" class="Default">
+      <node ref="U1" pin="17" pinfunction="3V3_17" pintype="power_out+no_connect"/>
     </net>
     <net code="32" name="unconnected-(U1-A6-Pad25)" class="Default">
       <node ref="U1" pin="25" pinfunction="A6_25" pintype="input+no_connect"/>
