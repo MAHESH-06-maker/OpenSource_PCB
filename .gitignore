@@ -1,0 +1,11 @@
+# Machine-local / generated artifacts (do not commit to open-source repo)
+.tools/
+*.lck
+*.kicad_prl
+__pycache__/
+*.pyc
+*.bak
+*-backups/
+fab/
+.DS_Store
+Thumbs.db

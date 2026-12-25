@@ -1,0 +1,2 @@
+(sym_lib_table (version 7)
+ (lib (name "LF")(type "KiCad")(uri "${KIPRJMOD}/LF.kicad_sym")(options "")(descr "Logical blocks only")))

@@ -1,0 +1,2 @@
+(fp_lib_table (version 7)
+ (lib (name "CarrierParts")(type "KiCad")(uri "${KIPRJMOD}/CarrierParts.pretty")(options "")(descr "Fit study")))
