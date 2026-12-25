@@ -1,6 +1,7 @@
 # Revision 15 hardware
 The [pin schedule](rev15/connections.csv) lists every component, value, pin, net and assigned footprint. The [breadboard guide](rev15/Breadboard.md) covers the rail voltages, polarity, switches, rod-hole coordinates and off-board wiring.
 
+- J1 is a vertical 1×8 2.54 mm header oriented with square pin 1 (`GND`) on the right and pin 8 (`EN`) on the left in the top view (`EN, S3, S2, S1, S0, SIG, +5V, GND` left to right), matching the Robo Junkies LFS-16A top-view silkscreen and square `GND` pad.
 - J2 is the vertical AMASS XT30UPB-M on 5 mm centers. Pad 1 goes to ground and pad 2 to battery positive. The PCB and schematic use identical numbering.
 - SW1 uses a provisional 5 mm terminal pitch, 1.5 mm holes and 13.2 × 7 mm outline. Pad 2 feeds pad 1 when on. Check the purchased variant's pin spacing, insertion fit and DC switching rating. The retailer lists 5 mm spacing. A separate SS12D10 variant has 4.7 mm spacing. The exact pack and motor surge must fit the purchased contacts' rating before battery operation. [Indian listing](https://www.flyrobo.in/ss12d10-3pin-5mm-straight-feet-toggle-switch) · [Variant drawing](https://datasheet.lcsc.com/datasheet/pdf/a24be32afc5dfb259de8a64a9ebe1c20.pdf)
 - J3–J5 have 2.54 mm centers, 1.0 mm drills and a provisional housing envelope. Verify the RASHRI samples' actual body, keyed direction, pin diameter, wire order and current rating.
