@@ -1,6 +1,6 @@
 # Yantrika Line Follower — Carrier PCB (Revision 15)
 
-Open-source **122 × 78 mm** KiCad 10 carrier PCB for a high-speed maze/line-following robot built around an **Arduino Nano (ATmega328P)**, a **SparkFun TB6612FNG** dual motor driver, a **Robo Junkies LFS-16A** 16-channel multiplexed IR sensor array, two **N20** drive motors, an **8520** coreless suction fan driven through an **IRLZ44N** low-side MOSFET, dual **MP1584EN** buck regulators (`5.00 V` logic and `3.70 V` suction), a board-mounted **SS12D10** power slide switch, and four tactile control buttons.
+Open-source **132 × 78 mm** KiCad 10 carrier PCB for a high-speed maze/line-following robot built around an **Arduino Nano (ATmega328P)**, a **SparkFun TB6612FNG** dual motor driver, a **Robo Junkies LFS-16A** 16-channel multiplexed IR sensor array, two **N20** drive motors, an **8520** coreless suction fan driven through an **IRLZ44N** low-side MOSFET, dual **MP1584EN** buck regulators (`5.00 V` logic and `3.70 V` suction), a board-mounted **SS12D10** power slide switch, and four tactile control buttons.
 
 ![Rev 15 Carrier PCB — Top Render](rev15/Top.png)
 
@@ -23,7 +23,7 @@ Every connection across all **28 components** (**95 connected pins, 11 NC pins, 
 | Controller | `U1` Arduino Nano (ATmega328P) | `VIN` unused; powered via `5V` pin from `U3` |
 | Line Sensor | `J1` Robo Junkies LFS-16A (1×8) | Top view left → right: `EN, S3, S2, S1, S0, SIG, +5V, GND` (square pin `1` = `GND` on the right); `EN` tied to `GND` |
 | Motor Driver | `U2` SparkFun TB6612FNG | Breakout order matches SparkFun (`BO2` above `BO1` on the left); `STBY` tied to `+5V_LOGIC` |
-| Drive Motors | `J3` Left N20, `J4` Right N20 | 2-pin 2.54 mm RASHRI straight headers (`12 W × 15 H mm` motor, 18 mm clamp pitch) |
+| Drive Motors | `J3` Left N20, `J4` Right N20 | 2-pin 2.54 mm RASHRI straight headers; top-mounted sideways (`15 L × 12 W mm` box), `26.6 × 11.5 mm` clamp (`8.5 mm` slotted ears, `18.0 mm` pitch, `Ø2.0 mm` holes) |
 | Suction Fan | `J5` 8520 motor, `Q1` IRLZ44N, `D1` 1N5822 | Low-side PWM via `D3 → R1 (220 Ω) → GATE`, `R2 (10 kΩ)` pull-down; `D1` striped cathode (`K`) to `+3V7_SUCTION`; off-board `100 nF` cap across motor terminals |
 | Power Input | `J2` AMASS XT30UPB-M, `SW1` SS12D10 | 2S LiPo (up to `8.4 V`); `J2.1 = GND`, `J2.2 = BAT_POS → SW1.2 (center) → SW1.1 (VBAT_SW)`; `SW1.3` is NC (can be live when OFF) |
 | Regulators | `U3` MP1584 (`5.00 V`), `U4` MP1584 (`3.70 V`) | `OUT+`/`OUT−` on left, `IN+`/`IN−` on right (verify bottom silkscreen polarity before soldering) |
@@ -90,7 +90,7 @@ Intended firmware flow: calibrate via one 360° spin on power-up → wait for `L
    - `J3–J5` RASHRI 2-pin 2.54 mm straight headers and latch direction
    - `U2` SparkFun TB6612FNG breakout order and `U3`/`U4` MP1584 hole spacing and silkscreen polarity
    - Sensor bar Ø2.2 mm M2 holes (50 mm apart; `2.5 mm` left offset from board centerline `(148, 65)` — see [rev15/Breadboard.md](rev15/Breadboard.md))
-   - Motor clamps (`18 mm` pitch) and fan mounting pattern (`32 mm`)
+   - Motor clamps (`26.6 × 11.5 mm`, `8.5 mm` slotted ears, `18.0 mm` pitch, `4 × Ø2.0 mm` — confirm M2 clearance) and fan mounting pattern (`32 mm`)
 
 ### 4. First Power-Up Safety Checklist
 1. **Unplug** the Nano, motor driver, sensor, and motors. Use a **current-limited bench supply** with USB disconnected.
