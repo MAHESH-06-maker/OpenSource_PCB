@@ -3,4 +3,6 @@
 (fp_rect (start -1.9 -3.8) (end 11.9 3.8) (stroke (width 0.12) (type default)) (fill no) (layer "F.CrtYd"))
 (pad "1" thru_hole rect (at 0 0) (size 2.4 2.4) (drill 1.5) (layers "*.Cu" "*.Mask"))
 (pad "2" thru_hole circle (at 5 0) (size 2.4 2.4) (drill 1.5) (layers "*.Cu" "*.Mask"))
-(pad "3" thru_hole circle (at 10 0) (size 2.4 2.4) (drill 1.5) (layers "*.Cu" "*.Mask")))
+(pad "3" thru_hole circle (at 10 0) (size 2.4 2.4) (drill 1.5) (layers "*.Cu" "*.Mask"))
+ (model "${KIPRJMOD}/CarrierParts.3dshapes/SS12D10.wrl" (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
+)

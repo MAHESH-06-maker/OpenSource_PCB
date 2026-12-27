@@ -40,4 +40,18 @@ Wire one contact of each button to GND and the opposite contact to its Nano inpu
 
 The intended driving firmware spins once through 360 degrees on power-up to calibrate, stops, and waits for LEFT or RIGHT. It records the dry run, stops at the finish, and retains the optimized route while powered. Return the robot to the start and press REPLAY. The PCB provides the inputs; calibration, turn estimation, path recording, optimization and replay require driving firmware. The board has no wheel encoder or heading sensor to measure an exact revolution.
 
-Print Fit.pdf at 100%. The outline is 132 × 78 mm (both motor ears extended +5 mm outward so top-mounted N20 motors and clamps clear J3, SW4, SW1 and `/VBAT_SW` without moving components). The two Ø2.2 mm M2 sensor holes are 50 mm apart at x = -27.5 and +22.5, both y = 22.5 mm relative to the board origin (148,65). Allow for the 2.5 mm left offset in the printed mount if centering the bar. Motor reference box is 15 mm long (left-to-right) × 12 mm wide (top-to-bottom) on the upper side; the four Ø2.0 mm clamp holes sit at x = 86.50 / 209.50 and y = 109.40 / 127.40 (18.0 mm pitch, matching the 26.6 × 11.5 mm clamp with 8.5 mm slotted ears — confirm 2.0 vs 2.2 mm M2 clearance). Verify the fan's 32 mm mounting pattern.
+## Sensor rods and cap screws
+
+Print Fit.pdf at 100% and measure the 50 mm scale bar. The overall board envelope is 132 x 91 mm. The rectangular central tab is 59 mm wide and extends 13 mm forward of the shoulder beside J1. In the top view with J1 at the front, use the midpoint of the tab's straight front edge as the datum (KiCad X = 148, Y = 52 mm). Positive depth runs back toward J1.
+
+| Feature | Lateral distance from center | Depth from front edge |
+|---|---:|---:|
+| Left / right rod axis | -25 / +25 mm | Along the tab |
+| Left cap screw centers | -20 mm | 3.5 and 9.5 mm |
+| Right cap screw centers | +20 mm | 3.5 and 9.5 mm |
+
+At the sensor end, the M2 screws pass through the rods into the two sensor mounting positions on 50 mm centers. At the carrier end, the rods rest on the PCB. Each printed cap uses two M2.5 x 5 mm screws through 2.7 mm non-plated clearance holes on its inboard side. Use the 1:1 sheet to check rod width and cap overhang against J1 and C4. Check the screw engagement with the actual PCB and printed cap before ordering. SW5 REPLAY now sits beside the lower half of the Nano on the left edge and still uses A5.
+
+## Motor and fan fit
+
+Motor reference box is 15 mm long (left-to-right) × 12 mm wide (top-to-bottom) on the upper side; the four Ø2.0 mm clamp holes sit at x = 86.50 / 209.50 and y = 109.40 / 127.40 (18.0 mm pitch, matching the 26.6 × 11.5 mm clamp with 8.5 mm slotted ears — confirm 2.0 vs 2.2 mm M2 clearance). Verify the fan's 32 mm mounting pattern.

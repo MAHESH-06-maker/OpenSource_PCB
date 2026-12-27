@@ -17,4 +17,6 @@
 (pad "16" thru_hole circle (at 7.62 3.81) (size 1.7 1.7) (drill 1) (layers "*.Cu" "*.Mask"))
 (pad "12" thru_hole circle (at 7.62 6.35) (size 1.7 1.7) (drill 1) (layers "*.Cu" "*.Mask"))
 (pad "5" thru_hole circle (at 7.62 8.89) (size 1.7 1.7) (drill 1) (layers "*.Cu" "*.Mask"))
+
+ (model "${KIPRJMOD}/CarrierParts.3dshapes/TB6612FNG.wrl" (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
 )

@@ -1,6 +1,6 @@
 # Yantrika Line Follower — Carrier PCB (Revision 15)
 
-Open-source **132 × 78 mm** KiCad 10 carrier PCB for a high-speed maze/line-following robot built around an **Arduino Nano (ATmega328P)**, a **SparkFun TB6612FNG** dual motor driver, a **Robo Junkies LFS-16A** 16-channel multiplexed IR sensor array, two **N20** drive motors, an **8520** coreless suction fan driven through an **IRLZ44N** low-side MOSFET, dual **MP1584EN** buck regulators (`5.00 V` logic and `3.70 V` suction), a board-mounted **SS12D10** power slide switch, and four tactile control buttons.
+Open-source **132 × 91 mm** KiCad 10 carrier PCB for a high-speed maze/line-following robot built around an **Arduino Nano (ATmega328P)**, a **SparkFun TB6612FNG** dual motor driver, a **Robo Junkies LFS-16A** 16-channel multiplexed IR sensor array, two **N20** drive motors, an **8520** coreless suction fan driven through an **IRLZ44N** low-side MOSFET, dual **MP1584EN** buck regulators (`5.00 V` logic and `3.70 V` suction), a board-mounted **SS12D10** power slide switch, and four tactile control buttons.
 
 ![Rev 15 Carrier PCB — Top Render](rev15/Top.png)
 
@@ -89,7 +89,7 @@ Intended firmware flow: calibrate via one 360° spin on power-up → wait for `L
    - `J2` vertical XT30UPB-M (5 mm centers) and `SW1` SS12D10 (provisional 5 mm pitch — check vs. 4.7 mm variants)
    - `J3–J5` RASHRI 2-pin 2.54 mm straight headers and latch direction
    - `U2` SparkFun TB6612FNG breakout order and `U3`/`U4` MP1584 hole spacing and silkscreen polarity
-   - Sensor bar Ø2.2 mm M2 holes (50 mm apart; `2.5 mm` left offset from board centerline `(148, 65)` — see [rev15/Breadboard.md](rev15/Breadboard.md))
+   - Sensor rods on 50 mm centers and four 2.7 mm cap holes on a 40 x 6 mm pattern. Print the [fit sheet](rev15/Fit.pdf) to check the rod and cap footprint.
    - Motor clamps (`26.6 × 11.5 mm`, `8.5 mm` slotted ears, `18.0 mm` pitch, `4 × Ø2.0 mm` — confirm M2 clearance) and fan mounting pattern (`32 mm`)
 
 ### 4. First Power-Up Safety Checklist
